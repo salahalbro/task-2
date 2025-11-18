@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/task-2/static/css/main.33dbb226.css",
-    "main.js": "/task-2/static/js/main.04b9eab9.js",
+    "main.js": "/task-2/static/js/main.c2c42158.js",
     "static/js/453.c474664f.chunk.js": "/task-2/static/js/453.c474664f.chunk.js",
     "static/media/fa-solid-900.woff2": "/task-2/static/media/fa-solid-900.8ae0d37556ff1e685de2.woff2",
     "static/media/fa-brands-400.woff2": "/task-2/static/media/fa-brands-400.1c5c7716b05754cb4eab.woff2",
@@ -9,11 +9,11 @@
     "static/media/fa-v4compatibility.woff2": "/task-2/static/media/fa-v4compatibility.e4340c52a50e727c6afa.woff2",
     "index.html": "/task-2/index.html",
     "main.33dbb226.css.map": "/task-2/static/css/main.33dbb226.css.map",
-    "main.04b9eab9.js.map": "/task-2/static/js/main.04b9eab9.js.map",
+    "main.c2c42158.js.map": "/task-2/static/js/main.c2c42158.js.map",
     "453.c474664f.chunk.js.map": "/task-2/static/js/453.c474664f.chunk.js.map"
   },
   "entrypoints": [
     "static/css/main.33dbb226.css",
-    "static/js/main.04b9eab9.js"
+    "static/js/main.c2c42158.js"
   ]
 }
